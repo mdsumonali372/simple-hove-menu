@@ -1,0 +1,52 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1140px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 80px;
+}
+
+.menu-list {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.menu-item {
+  position: relative;
+}
+
+.active {
+  color: #ee6d27;
+}
+
+.dropdown {
+  background-color: aqua;
+  display: none;
+  position: absolute;
+  width: 150px;
+  padding: 8px;
+}
+
+.menu-item:hover .dropdown {
+  display: block;
+}
